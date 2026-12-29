@@ -1,0 +1,2 @@
+const list = document.getElementById('list'), li = (t, s) => { const e = document.createElement('li'), b = document.createElement('b'); b.textContent = t; e.append(b, document.createElement('br'), s); return e; };
+fetch('cases.json', {cache: 'no-cache'}).then(r => r.json()).then(x => { list.replaceChildren(...JSON.parse(x.list).cases.map(c => li(c.title, c.line))); }).catch(() => list.replaceChildren(li('No new cases yet', 'The first case is built into the game.')));
