@@ -12,7 +12,7 @@ No server, no database, no AI, no monthly cost. The game sends nothing here. It 
 3. Open **Settings, Pages** and set Source to **GitHub Actions**.
 4. The phone app already has this address built in. If the page ever moves, change it before a store release:
 
-       node tools/setup.mjs com.yourcompany 1.0.0 help@yourcompany.com RULES_ADDRESS https://chronocut.github.io/whole-town-cases/cases.json
+       node tools/setup.mjs "" "" "" "" https://chronocut.github.io/whole-town-cases/cases.json
 
 The page goes live straight away and says there are no new cases yet. The game says the same.
 5. Do the short rehearsal in `practice/README.md` before the first store release.
